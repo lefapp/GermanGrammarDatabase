@@ -1884,7 +1884,7 @@ Stockholm|DAS
 Studium|DAS
 Surfen|DAS
 Tablett|DAS
-Taj Mahal Palace (Hotel)|DAS
+Taj Mahal Palace|DAS
 Talent|DAS
 Tanzen|DAS
 Telefonieren|DAS
