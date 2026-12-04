@@ -837,12 +837,12 @@ Gelb|DAS
 Gemüse|DAS
 Gepäck|DAS
 Gerät|DAS
-Gericht|DAS
 Geschäft|DAS
 Geschenk|DAS
 Geschirr|DAS
 Gesetz|DAS
-Gesicht Gespräch|DAS
+Gesicht|DAS
+Gespräch|DAS
 Getränk|DAS
 Gewitter|DAS
 Griechenland|DAS
