@@ -1636,7 +1636,6 @@ Vorbild|DAS
 Waschbecken|DAS
 Wasser|DAS
 WC|DAS
-Werbeprospekt|DAS
 Werk|DAS
 Wetter|DAS
 Wochenende|DAS
