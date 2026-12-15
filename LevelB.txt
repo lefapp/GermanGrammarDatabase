@@ -1425,7 +1425,6 @@ WC|DAS
 Werk|DAS
 Wetter|DAS
 Wochenende|DAS
-Wort|DAS
 Wörterbuch|DAS
 Wunder|DAS
 Yoga|DAS
