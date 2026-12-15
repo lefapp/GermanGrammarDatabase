@@ -804,7 +804,6 @@ Wasser|DAS
 WC|DAS
 Wetter|DAS
 Wochenende|DAS
-Wort|DAS
 Zeugnis|DAS
 Ziel|DAS
 Zimmer|DAS
